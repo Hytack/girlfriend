@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Eu Te Amo 💖</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <main class="card">
+    <h1 id="titulo">Eu Te Amo 💕</h1>
+
+    <!-- Carrossel de 5 fotos -->
+    <div class="fotos-container">
+      <img src="amor.jpg" alt="Nós dois" class="foto ativa" />
+      <img src="amor2.jpg" alt="Nós dois" class="foto" />
+      <img src="amor3.jpg" alt="Nós dois" class="foto" />
+      <img src="amor4.jpg" alt="Nós dois" class="foto" />
+      <img src="amor5.jpg" alt="Nós dois" class="foto" />
+    </div>
+
+    <!-- Botões -->
+    <button id="surpresa">Clique Aqui</button>
+    <button id="segredo">❓</button>
+    <button id="playMusic">🎵 Tocar música</button>
+
+    <!-- Carta secreta -->
+    <div id="conteudoSecreto" style="display:none; margin-top:20px; padding:15px; background:rgba(255,192,203,0.2); border-radius:12px; box-shadow:0 4px 15px rgba(0,0,0,0.2); max-width:400px; margin-left:auto; margin-right:auto;">
+      <p style="font-size:1.1rem; line-height:1.5; text-align:center; color:#fff;">
+        Meu Amor 💖,<br><br>
+        Cada dia ao seu lado é mágico.  
+        Lembro de todos os nossos momentos e como você torna minha vida mais feliz.  
+        Obrigado por ser você, por me fazer sorrir e por estar sempre comigo.<br><br>
+        Te amo para sempre! 💕<br>
+        — Vynni
+      </p>
+    </div>
+
+    <div id="container"></div>
+    <p class="rodape">— Vynni</p>
+
+    <audio id="musica" loop>
+      <source src="Mel.mp3" type="audio/mpeg">
+    </audio>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
